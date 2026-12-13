@@ -1,0 +1,4 @@
+interface:
+  display_name: "CCF-A Paper"
+  short_description: "从公平对照、实验复核到英文写作、可编辑论文图和投稿检查"
+  default_prompt: "用 $ccf-a-paper 核对每条贡献能否从方法、公式和对照实验得到支持，先给建议，不改稿。"
