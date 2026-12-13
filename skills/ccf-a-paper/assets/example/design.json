@@ -1,0 +1,15 @@
+{
+  "protocol": "synthetic-dev-v1",
+  "datasets": ["Example-A", "Example-B"],
+  "seeds": ["7", "11"],
+  "methods": {
+    "Lexical": "baseline",
+    "Encoder": "baseline",
+    "Revision": "full",
+    "w/o context": "ablation"
+  },
+  "metrics": {
+    "Accuracy": {"direction": "max", "unit": "%"},
+    "Latency": {"direction": "min", "unit": "ms"}
+  }
+}

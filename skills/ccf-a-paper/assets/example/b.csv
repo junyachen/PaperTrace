@@ -1,0 +1,7 @@
+dataset,protocol,seed,item,point,truth,pred
+Toy,pilot,7,s2,2,change,change
+Toy,pilot,7,s1,2,refund,refund
+Toy,pilot,7,s4,2,other,refund
+Toy,pilot,7,s3,2,refund,change
+Toy,pilot,7,s6,2,refund,refund
+Toy,pilot,7,s5,2,change,change

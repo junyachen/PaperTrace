@@ -1,0 +1,17 @@
+dataset,protocol,method,seed,Accuracy,Latency
+Example-A,synthetic-dev-v1,Lexical,7,80,4.1
+Example-A,synthetic-dev-v1,Lexical,11,81,3.9
+Example-A,synthetic-dev-v1,Encoder,7,79,6.1
+Example-A,synthetic-dev-v1,Encoder,11,81,5.9
+Example-A,synthetic-dev-v1,Revision,7,81,5.1
+Example-A,synthetic-dev-v1,Revision,11,83,4.9
+Example-A,synthetic-dev-v1,w/o context,7,79,4.1
+Example-A,synthetic-dev-v1,w/o context,11,81,3.9
+Example-B,synthetic-dev-v1,Lexical,7,77,4.1
+Example-B,synthetic-dev-v1,Lexical,11,79,3.9
+Example-B,synthetic-dev-v1,Encoder,7,79,5.1
+Example-B,synthetic-dev-v1,Encoder,11,81,4.9
+Example-B,synthetic-dev-v1,Revision,7,79,3.7
+Example-B,synthetic-dev-v1,Revision,11,80,3.9
+Example-B,synthetic-dev-v1,w/o context,7,79,3.7
+Example-B,synthetic-dev-v1,w/o context,11,81,3.9
